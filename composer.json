@@ -13,7 +13,7 @@
         "php": "^8.5",
         "ext-dom": "*",
 
-        "simplesamlphp/xml-common": "~3.0"
+        "simplesamlphp/xml-common": "dev-bugfix/no-normalization"
     },
     "require-dev": {
         "phpunit/phpunit": "^13.3",
