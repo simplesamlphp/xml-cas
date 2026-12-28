@@ -15,7 +15,7 @@
         "php": "^8.5",
         "ext-dom": "*",
 
-        "simplesamlphp/xml-common": "^3.3"
+        "simplesamlphp/xml-common": "^4.0"
     },
     "require-dev": {
         "phpunit/phpunit": "^13.3",
